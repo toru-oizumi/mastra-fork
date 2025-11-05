@@ -1,10 +1,13 @@
 {
-  "name": "@mastra/core",
+  "name": "@toruoizumi/mastra-core-fork",
   "version": "0.22.2",
   "license": "Apache-2.0",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "files": [
     "dist",
     "CHANGELOG.md",
